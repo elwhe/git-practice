@@ -1,1 +1,1 @@
-﻿API version: v2
+﻿API version: v2-stable
